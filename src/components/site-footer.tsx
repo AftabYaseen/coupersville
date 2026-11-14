@@ -47,7 +47,7 @@ async function currentYear() {
 export async function SiteFooter() {
   const [year, pioneer] = await Promise.all([currentYear(), pioneerOffer()]);
   return (
-    <footer className="mt-16 bg-evergreen-900 text-[#c9d6cf]">
+    <footer className="site-footer bg-evergreen-900 text-[#c9d6cf]">
       <div className="mx-auto grid max-w-5xl gap-8 px-4 py-12 md:grid-cols-[minmax(0,1.3fr)_repeat(3,minmax(0,1fr))]">
         <div>
           {/* The reversed logo, for dark surfaces. */}

@@ -102,6 +102,16 @@ h2 {
 }
 
 @layer components {
+  /* Space above the footer. A page that ends on a full-width dark band marks it data-meets-footer:
+     the band then meets the footer directly, with a thin line so the two dark blocks stay apart. */
+  .site-footer {
+    margin-top: 4rem;
+  }
+  body:has([data-meets-footer]) .site-footer {
+    margin-top: 0;
+    border-top: 1px solid rgb(255 255 255 / 0.15);
+  }
+
   /* Deal values ("20% OFF", "FREE") in Fraunces, the hero of each ticket. */
   .offer-text {
     font-family: var(--font-display);

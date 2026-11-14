@@ -147,7 +147,7 @@ export default function Home() {
         </div>
       </div>
 
-      <section className="mt-12 bg-evergreen-900 text-[#c9d6cf]" aria-labelledby="business-heading">
+      <section data-meets-footer className="mt-12 bg-evergreen-900 text-[#c9d6cf]" aria-labelledby="business-heading">
         <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 py-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)]">
           <div>
             <h2 id="business-heading" className="wordmark text-3xl text-white sm:text-4xl">
