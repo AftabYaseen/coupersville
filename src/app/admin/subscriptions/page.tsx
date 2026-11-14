@@ -65,7 +65,7 @@ async function SubscriptionsContent({ searchParams }: { searchParams: PageProps<
     <div className="mx-auto max-w-5xl px-4 py-10">
       <h1 className="wordmark text-4xl text-primary">Subscriptions</h1>
       <p className="mt-2">
-        Grant, extend or revoke complimentary plans. Paid plans are read-only here. Businesses still setting up are not listed.
+        Grant, extend or revoke complimentary plans. Paid plans are read-only here. Businesses still setting up are not listed.{" "}
         {names.founding} seats are on the <Link href="/admin/offers" className="font-medium text-primary underline underline-offset-4">Offers</Link> page.
       </p>
 
