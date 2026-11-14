@@ -109,8 +109,8 @@ async function JustForYouContent({ params }: { params: PageProps<"/just-for-you/
   return (
     <div className="grid gap-8">
       <div>
-        <p className="inline-flex items-center gap-2 rounded-sm border border-line bg-white px-3 py-1 font-semibold text-primary">
-          <Gift aria-hidden size={18} strokeWidth={1.5} />
+        <p className="badge bg-white text-sm">
+          <Gift aria-hidden size={18} strokeWidth={1.8} />
           {SHOPPER_LABEL}
         </p>
         <h1 className="wordmark mt-3 text-4xl text-primary">An offer from {d.business.name}, just for you</h1>
@@ -140,7 +140,7 @@ async function JustForYouContent({ params }: { params: PageProps<"/just-for-you/
           }
         >
           {d.image_path && (
-            <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-sm border border-line">
+            <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-md border border-line">
               <Image
                 src={publicImageUrl(COUPON_IMAGE_BUCKET, d.image_path)}
                 alt=""
@@ -186,7 +186,7 @@ async function JustForYouContent({ params }: { params: PageProps<"/just-for-you/
               <ul className="mt-3 grid gap-4">
                 {stores.map((s) => (
                   <li key={s.id} className="flex gap-3">
-                    <MapPin aria-hidden size={18} strokeWidth={1.5} className="mt-1 shrink-0 text-primary" />
+                    <MapPin aria-hidden size={18} strokeWidth={1.8} className="mt-1 shrink-0 text-primary" />
                     <div>
                       <p className="font-semibold">
                         {s.store_name}
@@ -214,7 +214,7 @@ async function JustForYouContent({ params }: { params: PageProps<"/just-for-you/
                   alt=""
                   width={56}
                   height={56}
-                  className="size-14 rounded-sm border border-line object-cover"
+                  className="size-14 rounded-md border border-line object-cover"
                 />
               )}
               <h2 id="business-heading" className="text-xl font-semibold">
@@ -231,7 +231,7 @@ async function JustForYouContent({ params }: { params: PageProps<"/just-for-you/
                     target="_blank"
                     className="inline-flex min-h-11 items-center gap-2 font-medium text-primary underline underline-offset-4"
                   >
-                    <Globe aria-hidden size={18} strokeWidth={1.5} />
+                    <Globe aria-hidden size={18} strokeWidth={1.8} />
                     Visit website
                   </a>
                 </li>
@@ -239,7 +239,7 @@ async function JustForYouContent({ params }: { params: PageProps<"/just-for-you/
               {d.business.contact_phone && (
                 <li>
                   <a href={`tel:${d.business.contact_phone}`} className="inline-flex min-h-11 items-center gap-2 font-medium text-primary">
-                    <Phone aria-hidden size={18} strokeWidth={1.5} />
+                    <Phone aria-hidden size={18} strokeWidth={1.8} />
                     {d.business.contact_phone}
                   </a>
                 </li>

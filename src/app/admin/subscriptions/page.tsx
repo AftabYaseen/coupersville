@@ -76,7 +76,7 @@ async function SubscriptionsContent({ searchParams }: { searchParams: PageProps<
               <Link
                 href={f.value === "all" ? "/admin/subscriptions" : `/admin/subscriptions?plan=${f.value}`}
                 aria-current={filter === f.value ? "page" : undefined}
-                className={`inline-flex min-h-11 items-center rounded-sm border border-line px-3 font-medium whitespace-nowrap ${
+                className={`inline-flex min-h-11 items-center rounded-full border border-line px-4 font-medium whitespace-nowrap ${
                   filter === f.value ? "bg-primary text-white" : "bg-white text-primary"
                 }`}
               >
@@ -100,7 +100,7 @@ async function SubscriptionsContent({ searchParams }: { searchParams: PageProps<
             return (
               <li key={b.id} className="panel grid gap-4 p-4 md:grid-cols-[1fr_minmax(0,22rem)]">
                 <div className="min-w-0">
-                  <Link href={`/admin/merchants/${b.id}`} className="font-semibold text-primary underline underline-offset-4">
+                  <Link href={`/admin/merchants/${b.id}`} className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">
                     {b.name}
                   </Link>
                   <p className="mt-1 flex flex-wrap gap-2">

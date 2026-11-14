@@ -170,7 +170,7 @@ export function RedeemScreen({ tokenId, couponId, privateKey, shortCode, qrSvg, 
   const tz = ticket.timeZone;
 
   const codePanel = (
-    <div className="grid gap-3 rounded-sm border border-line bg-white p-4 text-center">
+    <div className="grid gap-3 rounded-lg border border-line bg-white p-4 text-center">
       {qrSvg && (
         <div
           role="img"
@@ -199,7 +199,7 @@ export function RedeemScreen({ tokenId, couponId, privateKey, shortCode, qrSvg, 
     stub = torn ? null : codePanel;
   } else if (expired) {
     stub = (
-      <div className="grid gap-3 rounded-sm border border-line bg-white p-4 text-center">
+      <div className="grid gap-3 rounded-lg border border-line bg-white p-4 text-center">
         <p className="text-lg font-semibold">This QR code has expired</p>
         <p className="text-sm">
           Return to the{" "}
@@ -209,7 +209,7 @@ export function RedeemScreen({ tokenId, couponId, privateKey, shortCode, qrSvg, 
           to check whether the offer is still available, or get a new code if you are at the business now.
         </p>
         <button type="button" className="btn w-full" disabled={renewing} onClick={renew}>
-          <RefreshCw aria-hidden size={18} strokeWidth={1.5} />
+          <RefreshCw aria-hidden size={18} strokeWidth={1.8} />
           {renewing ? "Getting your code" : "Get a new code"}
         </button>
         {renewError && <FormMessage tone="error">{renewError}</FormMessage>}

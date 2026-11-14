@@ -230,7 +230,7 @@ export function Scanner({ stores }: { stores: ScanStore[] }) {
                   setChanging(false);
                 }}
               >
-                <Store aria-hidden size={22} strokeWidth={1.5} className="shrink-0 text-primary" />
+                <Store aria-hidden size={22} strokeWidth={1.8} className="shrink-0 text-primary" />
                 <span>
                   <span className="block font-semibold">{s.label}</span>
                   <span className="block text-sm">{s.detail}</span>
@@ -259,13 +259,13 @@ export function Scanner({ stores }: { stores: ScanStore[] }) {
       <FullScreen label="Coupon valid">
         <div className="mx-auto grid w-full max-w-md gap-5 px-4 py-6">
           <p className="font-medium">Review the purchase requirements below before applying the discount. Nothing is recorded until you confirm.</p>
-          <section className={`rounded-sm border border-line p-5 ${TINT_BG[offer.stock_tint]}`}>
-            <p className="offer-text inline-block bg-accent px-2 pt-1.5 pb-1 text-5xl tabular">
+          <section className={`rounded-lg border border-line p-5 shadow-sm ${TINT_BG[offer.stock_tint]}`}>
+            <p className="offer-text text-5xl text-evergreen-900 tabular">
               {formatOffer(offer.discount_type, offer.discount_value)}
             </p>
             {offer.just_for_you && (
-              <p className="mt-3 inline-flex items-center gap-1.5 rounded-sm border border-line bg-white px-2 py-0.5 font-medium">
-                <LockKeyhole aria-hidden size={16} strokeWidth={1.5} className="text-primary" />
+              <p className="badge mt-3 bg-white">
+                <LockKeyhole aria-hidden size={16} strokeWidth={1.8} className="text-primary" />
                 {SHOPPER_LABEL}
               </p>
             )}
@@ -313,7 +313,7 @@ export function Scanner({ stores }: { stores: ScanStore[] }) {
       return (
         <FullScreen label="Redemption confirmed" tone="success">
           <div className="mx-auto grid w-full max-w-md justify-items-center gap-4 px-4 py-10 text-center">
-            <CheckCircle2 aria-hidden size={96} strokeWidth={1.5} className="text-primary" />
+            <CheckCircle2 aria-hidden size={96} strokeWidth={1.8} className="text-primary" />
             <h2 className="wordmark text-5xl text-primary">Redemption confirmed</h2>
             {response.offer && (
               <p className="text-xl">
@@ -341,7 +341,7 @@ export function Scanner({ stores }: { stores: ScanStore[] }) {
     return (
       <FullScreen label={`Coupon not valid: ${failure.title}`} tone="failure">
         <div className="mx-auto grid w-full max-w-md justify-items-center gap-4 px-4 py-10 text-center">
-          <XCircle aria-hidden size={96} strokeWidth={1.5} className="text-urgent" />
+          <XCircle aria-hidden size={96} strokeWidth={1.8} className="text-urgent" />
           <h2 className="wordmark text-4xl text-urgent">Coupon not valid</h2>
           <p className="text-xl font-semibold">{failure.title}</p>
           <p className="text-lg">
@@ -394,7 +394,7 @@ export function Scanner({ stores }: { stores: ScanStore[] }) {
 
       {cameraNote && (
         <div className="panel flex gap-3 p-4">
-          <CameraOff aria-hidden size={22} strokeWidth={1.5} className="mt-0.5 shrink-0 text-primary" />
+          <CameraOff aria-hidden size={22} strokeWidth={1.8} className="mt-0.5 shrink-0 text-primary" />
           <p>{cameraNote}</p>
         </div>
       )}
@@ -402,7 +402,7 @@ export function Scanner({ stores }: { stores: ScanStore[] }) {
       <div className={cameraNote ? "hidden" : "grid gap-2"}>
         <div
           id={READER_ID}
-          className="aspect-square w-full overflow-hidden rounded-sm border border-line bg-evergreen-900 [&_video]:h-full [&_video]:w-full [&_video]:object-cover"
+          className="aspect-square w-full overflow-hidden rounded-lg border border-line bg-evergreen-900 [&_video]:h-full [&_video]:w-full [&_video]:object-cover"
         />
         <p className="text-sm" role="status">
           {checking

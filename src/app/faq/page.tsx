@@ -449,7 +449,7 @@ export default async function FaqPage() {
             <li key={g.id}>
               <a
                 href={`#${g.id}`}
-                className="inline-flex min-h-11 items-center rounded-sm border border-line bg-white px-3 font-medium text-primary"
+                className="inline-flex min-h-11 items-center rounded-full border border-line bg-white px-4 font-medium text-primary"
               >
                 {g.title}
               </a>
@@ -469,7 +469,7 @@ export default async function FaqPage() {
               <details key={q} className="group panel">
                 <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 p-4 font-semibold [&::-webkit-details-marker]:hidden">
                   {q}
-                  <ChevronDown aria-hidden size={20} strokeWidth={1.5} className="shrink-0 text-primary group-open:rotate-180" />
+                  <ChevronDown aria-hidden size={20} strokeWidth={1.8} className="shrink-0 text-primary group-open:rotate-180" />
                 </summary>
                 <div className="grid gap-3 px-4 pb-4">{a}</div>
               </details>

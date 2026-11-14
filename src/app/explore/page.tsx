@@ -23,7 +23,7 @@ export default function ExplorePage() {
           <div role="status" className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             <span className="sr-only">Loading categories</span>
             {Array.from({ length: 6 }, (_, i) => (
-              <div key={i} aria-hidden className="h-[112px] rounded-sm border border-line bg-white" />
+              <div key={i} aria-hidden className="h-[112px] rounded-md border border-line bg-white" />
             ))}
           </div>
         }

@@ -15,7 +15,7 @@ export function DeleteAccount({ consequences }: { consequences: string[] }) {
   if (!open) {
     return (
       <button type="button" className="btn btn-secondary border-urgent text-urgent" onClick={() => setOpen(true)}>
-        <Trash2 aria-hidden size={18} strokeWidth={1.5} />
+        <Trash2 aria-hidden size={18} strokeWidth={1.8} />
         Delete account
       </button>
     );
@@ -25,7 +25,7 @@ export function DeleteAccount({ consequences }: { consequences: string[] }) {
 
   return (
     <form
-      className="grid gap-4 rounded-sm border border-urgent bg-white p-5"
+      className="grid gap-4 rounded-lg border border-urgent bg-white p-5 shadow-sm"
       noValidate
       onSubmit={(e) => {
         e.preventDefault();

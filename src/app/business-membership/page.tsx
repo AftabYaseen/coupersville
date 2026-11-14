@@ -88,12 +88,12 @@ async function Levels() {
               <div className="grid content-start gap-3">
                 <h3 className="text-xl font-semibold">{l.name}</h3>
                 <dl className="grid grid-cols-2 gap-3 tabular sm:grid-cols-1">
-                  <div className="rounded-sm border border-line p-3">
+                  <div className="rounded-md border border-line p-3">
                     <dt className="text-sm">Pay annually</dt>
                     <dd className="text-2xl font-semibold">{l.annual ?? "Custom quote"}</dd>
                     {l.annual && <dd className="text-sm">Paid in full at sign up</dd>}
                   </div>
-                  <div className="rounded-sm border border-line p-3">
+                  <div className="rounded-md border border-line p-3">
                     <dt className="text-sm">Pay monthly</dt>
                     <dd className="text-2xl font-semibold">{l.monthly ?? (l.annual ? "Annual only" : "Custom quote")}</dd>
                     {l.monthly && <dd className="text-sm">Per month</dd>}
@@ -103,7 +103,7 @@ async function Levels() {
               <div className="grid content-start gap-3">
                 <p>{l.details}</p>
                 {l.code === FOUNDING_OFFER && (
-                  <Link href="/pioneer-circle" className="font-medium text-primary underline underline-offset-4 justify-self-start">
+                  <Link href="/pioneer-circle" className="inline-flex min-h-11 items-center justify-self-start font-medium text-primary underline underline-offset-4">
                     What it means to join the {l.name}
                   </Link>
                 )}

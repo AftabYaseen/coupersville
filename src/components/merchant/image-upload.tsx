@@ -57,7 +57,7 @@ export function ImageUpload({ label, hint, bucket, businessId, value, onChange, 
         {label}
       </p>
       {value ? (
-        <div className={`relative overflow-hidden rounded-sm border border-line bg-white ${previewBox}`}>
+        <div className={`relative overflow-hidden rounded-md border border-line bg-white ${previewBox}`}>
           <Image
             src={publicImageUrl(bucket, value)}
             alt=""
@@ -68,7 +68,7 @@ export function ImageUpload({ label, hint, bucket, businessId, value, onChange, 
         </div>
       ) : (
         <div
-          className={`flex items-center justify-center rounded-sm border border-dashed border-line bg-white text-sm ${previewBox}`}
+          className={`flex items-center justify-center rounded-md border border-dashed border-line bg-white text-sm ${previewBox}`}
         >
           No image yet
         </div>
@@ -95,7 +95,7 @@ export function ImageUpload({ label, hint, bucket, businessId, value, onChange, 
           disabled={disabled || uploading}
           onClick={() => inputRef.current?.click()}
         >
-          <ImagePlus aria-hidden size={18} strokeWidth={1.5} />
+          <ImagePlus aria-hidden size={18} strokeWidth={1.8} />
           {uploading ? "Uploading" : value ? "Replace image" : "Upload image"}
         </button>
         {value && (
@@ -105,7 +105,7 @@ export function ImageUpload({ label, hint, bucket, businessId, value, onChange, 
             disabled={disabled || uploading}
             onClick={() => void onChange(null)}
           >
-            <Trash2 aria-hidden size={18} strokeWidth={1.5} />
+            <Trash2 aria-hidden size={18} strokeWidth={1.8} />
             Remove image
           </button>
         )}

@@ -125,8 +125,8 @@ function TopList({
       ) : (
         <ol className="mt-3 grid gap-2">
           {rows.map((r) => (
-            <li key={r.key} className="flex items-baseline justify-between gap-3">
-              <Link href={r.href} className="min-w-0 font-medium text-primary underline underline-offset-4">
+            <li key={r.key} className="flex items-center justify-between gap-3">
+              <Link href={r.href} className="inline-flex min-h-11 min-w-0 items-center font-medium text-primary underline underline-offset-4">
                 {r.primary}
                 {r.secondary && <span className="block text-sm font-normal text-evergreen-900 no-underline">{r.secondary}</span>}
               </Link>

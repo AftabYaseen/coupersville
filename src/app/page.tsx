@@ -187,7 +187,7 @@ async function FoundingLine() {
         </p>
       </div>
       <div className="ticket-stub p-6">
-        <Link href="/pioneer-circle" className="font-semibold text-primary underline underline-offset-4">
+        <Link href="/pioneer-circle" className="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">
           About the {f.name}
         </Link>
       </div>

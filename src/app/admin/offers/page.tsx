@@ -49,7 +49,7 @@ async function OffersContent() {
               </div>
               {(o.seat_cap !== null || o.free_seats > 0) && (
                 <dl className="grid grid-cols-2 gap-3 tabular sm:grid-cols-3">
-                  <div className="rounded-sm border border-line p-3">
+                  <div className="rounded-md border border-line p-3">
                     <dt className="text-sm">Seats taken</dt>
                     <dd className="text-2xl font-semibold">
                       {Number(o.seats_used)}
@@ -57,7 +57,7 @@ async function OffersContent() {
                     </dd>
                   </div>
                   {o.free_seats > 0 && (
-                    <div className="rounded-sm border border-line p-3">
+                    <div className="rounded-md border border-line p-3">
                       <dt className="text-sm">Free seats taken</dt>
                       <dd className="text-2xl font-semibold">
                         {Number(o.free_seats_used)} of {o.free_seats}
@@ -65,7 +65,7 @@ async function OffersContent() {
                     </div>
                   )}
                   {o.free_seats > 0 && (
-                    <div className="rounded-sm border border-line p-3">
+                    <div className="rounded-md border border-line p-3">
                       <dt className="text-sm">Free seats left</dt>
                       <dd className="text-2xl font-semibold">{freeSeatsLeft(o)}</dd>
                     </div>

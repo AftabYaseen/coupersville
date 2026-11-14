@@ -33,7 +33,7 @@ export function FormMessage({ tone, children }: { tone: "error" | "success"; chi
   return (
     <p
       role={tone === "error" ? "alert" : "status"}
-      className={`rounded-sm border px-3 py-2.5 text-sm ${
+      className={`rounded-md border px-3.5 py-2.5 text-sm ${
         tone === "error" ? "border-urgent text-urgent bg-white" : "border-line bg-mint-100"
       }`}
     >

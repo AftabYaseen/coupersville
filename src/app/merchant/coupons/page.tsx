@@ -75,7 +75,7 @@ async function CouponsContent({ searchParams }: { searchParams: PageProps<"/merc
       <div className="flex flex-wrap items-end justify-between gap-4">
         <h1 className="wordmark text-4xl text-primary">Coupons</h1>
         <Link href="/merchant/coupons/new" className="btn">
-          <Plus aria-hidden size={18} strokeWidth={1.5} />
+          <Plus aria-hidden size={18} strokeWidth={1.8} />
           Create a coupon
         </Link>
       </div>
@@ -92,7 +92,7 @@ async function CouponsContent({ searchParams }: { searchParams: PageProps<"/merc
               <Link
                 href={`/merchant/coupons?view=${v}`}
                 aria-current={v === view ? "page" : undefined}
-                className={`inline-flex min-h-11 items-center gap-2 rounded-sm border border-line px-3 font-medium whitespace-nowrap ${
+                className={`inline-flex min-h-11 items-center gap-2 rounded-full border border-line px-4 font-medium whitespace-nowrap ${
                   v === view ? "bg-primary text-white" : "bg-white text-primary"
                 }`}
               >
@@ -125,8 +125,8 @@ async function CouponsContent({ searchParams }: { searchParams: PageProps<"/merc
                 <span className="flex flex-1 flex-wrap items-center justify-between gap-x-4 gap-y-1 p-4">
                   <span>
                     {c.visibility === "private" && (
-                      <span className="mb-1 inline-flex items-center gap-1.5 rounded-sm border border-line bg-white px-2 py-0.5 text-sm font-medium">
-                        <LockKeyhole aria-hidden size={14} strokeWidth={1.5} className="text-primary" />
+                      <span className="badge mb-1">
+                        <LockKeyhole aria-hidden size={14} strokeWidth={1.8} className="text-primary" />
                         {PRIVATE_OFFER_LABEL}
                       </span>
                     )}
@@ -147,7 +147,7 @@ async function CouponsContent({ searchParams }: { searchParams: PageProps<"/merc
                       </span>
                     )}
                   </span>
-                  <span className="offer-text bg-accent px-2 pt-1 pb-0.5 text-2xl tabular">
+                  <span className="offer-text text-2xl text-evergreen-900 tabular">
                     {formatOffer(c.discount_type, Number(c.discount_value))}
                   </span>
                 </span>

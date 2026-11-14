@@ -125,7 +125,7 @@ async function CouponContent({
             <Link href="/" className="inline-flex min-h-11 items-center font-medium text-primary underline-offset-4 hover:underline">
               Coupersville
             </Link>
-            <ChevronRight aria-hidden size={16} strokeWidth={1.5} className="text-primary" />
+            <ChevronRight aria-hidden size={16} strokeWidth={1.8} className="text-primary" />
           </li>
           <li className="flex items-center gap-1">
             <Link
@@ -134,7 +134,7 @@ async function CouponContent({
             >
               {shop.name}
             </Link>
-            <ChevronRight aria-hidden size={16} strokeWidth={1.5} className="text-primary" />
+            <ChevronRight aria-hidden size={16} strokeWidth={1.8} className="text-primary" />
           </li>
           <li aria-current="page" className="inline-flex min-h-11 items-center">
             {business.name}
@@ -167,7 +167,7 @@ async function CouponContent({
           }
         >
           {coupon.image_path && (
-            <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-sm border border-line">
+            <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-md border border-line">
               <Image
                 src={publicImageUrl(COUPON_IMAGE_BUCKET, coupon.image_path)}
                 alt=""
@@ -216,7 +216,7 @@ async function CouponContent({
                 <ul className="mt-3 grid gap-4">
                   {stores.map((s) => (
                     <li key={s.id} className="flex gap-3">
-                      <MapPin aria-hidden size={18} strokeWidth={1.5} className="mt-1 shrink-0 text-primary" />
+                      <MapPin aria-hidden size={18} strokeWidth={1.8} className="mt-1 shrink-0 text-primary" />
                       <div>
                         <p className="font-semibold">
                           {s.store_name}
@@ -251,7 +251,7 @@ async function CouponContent({
                   alt=""
                   width={56}
                   height={56}
-                  className="size-14 rounded-sm border border-line object-cover"
+                  className="size-14 rounded-md border border-line object-cover"
                 />
               )}
               <h2 id="business-heading" className="text-xl font-semibold">
@@ -268,7 +268,7 @@ async function CouponContent({
                     target="_blank"
                     className="inline-flex min-h-11 items-center gap-2 font-medium text-primary underline underline-offset-4"
                   >
-                    <Globe aria-hidden size={18} strokeWidth={1.5} />
+                    <Globe aria-hidden size={18} strokeWidth={1.8} />
                     Visit website
                   </a>
                 </li>
@@ -276,7 +276,7 @@ async function CouponContent({
               {business.contact_phone && (
                 <li>
                   <a href={`tel:${business.contact_phone}`} className="inline-flex min-h-11 items-center gap-2 font-medium text-primary">
-                    <Phone aria-hidden size={18} strokeWidth={1.5} />
+                    <Phone aria-hidden size={18} strokeWidth={1.8} />
                     {business.contact_phone}
                   </a>
                 </li>

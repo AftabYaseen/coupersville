@@ -48,7 +48,7 @@ export function Dialog({
         role="dialog"
         aria-modal="true"
         aria-labelledby={headingId}
-        className={`grid max-h-[92vh] w-full gap-4 overflow-y-auto rounded-t-sm border border-line bg-white p-5 pb-8 sm:rounded-sm ${
+        className={`grid max-h-[92vh] w-full gap-4 overflow-y-auto rounded-t-lg border border-line bg-white p-5 pb-8 shadow-lg sm:rounded-lg ${
           wide ? "max-w-3xl" : "max-w-md"
         }`}
         onClick={(e) => e.stopPropagation()}
@@ -63,7 +63,7 @@ export function Dialog({
             onClick={onClose}
             disabled={busy}
           >
-            <X aria-hidden size={22} strokeWidth={1.5} />
+            <X aria-hidden size={22} strokeWidth={1.8} />
             <span className="sr-only">Close</span>
           </button>
         </div>

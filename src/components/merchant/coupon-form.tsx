@@ -175,7 +175,7 @@ export function CouponForm(props: Props) {
       store={storeText}
     >
       {values.imagePath && (
-        <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-sm border border-line">
+        <div className="relative mt-4 aspect-[16/9] overflow-hidden rounded-md border border-line">
           <Image src={publicImageUrl(COUPON_IMAGE_BUCKET, values.imagePath)} alt="" fill sizes="300px" className="object-cover" />
         </div>
       )}
@@ -195,7 +195,7 @@ export function CouponForm(props: Props) {
                 {VISIBILITY_CHOICES.map((choice) => (
                   <label
                     key={choice.value}
-                    className={`flex min-h-11 cursor-pointer items-center gap-3 rounded-sm border border-line px-3 py-2 ${
+                    className={`flex min-h-11 cursor-pointer items-center gap-3 rounded-md border border-line px-3 py-2 ${
                       values.visibility === choice.value ? "bg-sky-100" : "bg-white"
                     }`}
                   >
@@ -223,11 +223,11 @@ export function CouponForm(props: Props) {
 
             <fieldset>
               <legend className="field-label">Discount type</legend>
-              <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
+              <div className="grid grid-cols-2 gap-2">
                 {OFFER_KINDS.map((kind) => (
                   <label
                     key={kind.value}
-                    className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-line px-3 ${
+                    className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-md border border-line px-3 ${
                       values.discountType === kind.value ? "bg-sky-100" : "bg-white"
                     }`}
                   >
@@ -414,7 +414,7 @@ export function CouponForm(props: Props) {
                       return (
                         <label
                           key={d.iso}
-                          className={`flex min-h-11 min-w-14 cursor-pointer items-center justify-center rounded-sm border border-line px-2 font-medium ${
+                          className={`flex min-h-11 min-w-14 cursor-pointer items-center justify-center rounded-full border border-line px-2 font-medium ${
                             on ? "bg-primary text-white" : "bg-white text-primary"
                           }`}
                         >
@@ -454,7 +454,7 @@ export function CouponForm(props: Props) {
               ].map((opt) => (
                 <label
                   key={opt.label}
-                  className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-line px-3 ${
+                  className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-md border border-line px-3 ${
                     values.allLocations === opt.all ? "bg-sky-100" : "bg-white"
                   }`}
                 >
@@ -510,7 +510,7 @@ export function CouponForm(props: Props) {
                     {pendingIntent === "draft" ? "Saving" : "Save draft"}
                   </button>
                   <button type="button" className="btn btn-secondary" disabled={pending} onClick={() => setPreviewOpen(true)}>
-                    <Eye aria-hidden size={18} strokeWidth={1.5} />
+                    <Eye aria-hidden size={18} strokeWidth={1.8} />
                     Preview coupon
                   </button>
                   <button type="button" className="btn" disabled={pending || !planActive} onClick={() => void askToPublish()}>
@@ -523,7 +523,7 @@ export function CouponForm(props: Props) {
                     {pendingIntent === "save" ? "Saving" : "Save changes"}
                   </button>
                   <button type="button" className="btn btn-secondary" disabled={pending} onClick={() => setPreviewOpen(true)}>
-                    <Eye aria-hidden size={18} strokeWidth={1.5} />
+                    <Eye aria-hidden size={18} strokeWidth={1.8} />
                     Preview coupon
                   </button>
                 </>

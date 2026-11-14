@@ -70,7 +70,7 @@ export default function ForBusinessesPage() {
           {REASONS.map(({ title, body, Icon }) => (
             <li key={title} className="panel p-5">
               <h3 className="flex items-center gap-2 font-semibold">
-                <Icon aria-hidden size={20} strokeWidth={1.5} className="shrink-0 text-primary" />
+                <Icon aria-hidden size={20} strokeWidth={1.8} className="shrink-0 text-primary" />
                 {title}
               </h3>
               <p className="mt-1">{body}</p>
@@ -99,7 +99,7 @@ export default function ForBusinessesPage() {
         <ol className="mt-4 grid gap-3">
           {STEPS.map(({ title, body }, i) => (
             <li key={title} className="panel flex gap-4 p-5">
-              <span className="offer-text flex size-12 shrink-0 items-center justify-center rounded-sm bg-accent text-3xl text-evergreen-900 tabular" aria-hidden>
+              <span className="offer-text flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-3xl text-evergreen-900 tabular" aria-hidden>
                 {i + 1}
               </span>
               <div>
@@ -124,7 +124,7 @@ async function FoundingCallout() {
   const f = await foundingCallout();
   if (!f) return null;
   return (
-    <p className="mt-6 rounded-sm border border-line bg-marigold-100 p-4">
+    <p className="mt-6 rounded-md border border-line bg-marigold-100 p-4">
       <span className="font-semibold">{f.name} offer:</span> The first {f.freeSeats} qualifying merchants to join between{" "}
       {f.from} and {f.to} receive one complimentary year. See{" "}
       <Link href="/business-membership" className="font-medium text-primary underline underline-offset-4">

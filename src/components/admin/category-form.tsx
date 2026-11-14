@@ -71,7 +71,7 @@ export function CategoryForm({ categoryId, defaults, onDone }: Props) {
           {STOCK_TINTS.map((t) => (
             <label
               key={t}
-              className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-sm border border-line px-3 ${TINT_BG[t]} ${
+              className={`flex min-h-11 cursor-pointer items-center gap-2 rounded-md border border-line px-3 ${TINT_BG[t]} ${
                 tint === t ? "font-semibold" : ""
               }`}
             >

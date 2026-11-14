@@ -67,12 +67,12 @@ export default function HowToSavePage() {
       <ol className="mt-8 grid gap-4">
         {STEPS.map(({ title, body, Icon }, i) => (
           <li key={title} className="panel flex gap-4 p-5">
-            <span className="offer-text flex size-12 shrink-0 items-center justify-center rounded-sm bg-accent text-3xl text-evergreen-900 tabular" aria-hidden>
+            <span className="offer-text flex size-12 shrink-0 items-center justify-center rounded-full bg-accent text-3xl text-evergreen-900 tabular" aria-hidden>
               {i + 1}
             </span>
             <div>
               <h2 className="flex items-center gap-2 text-xl font-semibold">
-                <Icon aria-hidden size={20} strokeWidth={1.5} className="text-primary" />
+                <Icon aria-hidden size={20} strokeWidth={1.8} className="text-primary" />
                 {title}
               </h2>
               <p className="mt-1">{body}</p>
@@ -81,7 +81,7 @@ export default function HowToSavePage() {
         ))}
       </ol>
 
-      <p className="mt-6 rounded-sm border border-line bg-marigold-100 p-4">
+      <p className="mt-6 rounded-md border border-line bg-marigold-100 p-4">
         <span className="font-semibold">Important:</span> Each QR coupon is intended for one customer and one redemption. Do not
         generate the code until you are ready to use it.
       </p>

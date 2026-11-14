@@ -27,7 +27,7 @@ export function DirectionsLink({ address, label = "Get directions", variant = "l
         }
       }}
     >
-      <Navigation aria-hidden size={18} strokeWidth={1.5} />
+      <Navigation aria-hidden size={18} strokeWidth={1.8} />
       {label}
       <span className="sr-only"> (opens your maps app)</span>
     </a>

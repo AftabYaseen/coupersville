@@ -42,7 +42,7 @@ async function WelcomeContent() {
   );
   return (
     <div className="mx-auto max-w-3xl px-4 py-10">
-      <p className="mb-6 rounded-sm border border-line bg-white p-4">
+      <p className="mb-6 rounded-md border border-line bg-white p-4">
         {business.name} is set up. You joined during the {offer.name} window, so here is what being a Pioneer looks like. You can
         read it again any time on the{" "}
         <Link href="/pioneer-circle" className="font-medium text-primary underline underline-offset-4">

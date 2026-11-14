@@ -80,7 +80,7 @@ async function EditCouponContent({
         <section className="panel mb-8 grid gap-3 p-5" aria-labelledby="private-link-heading">
           {published === "1" && <FormMessage tone="success">Your {PRIVATE_OFFER_LABEL} is published.</FormMessage>}
           <h2 id="private-link-heading" className="flex items-center gap-2 text-xl font-semibold">
-            <LockKeyhole aria-hidden size={20} strokeWidth={1.5} className="text-primary" />
+            <LockKeyhole aria-hidden size={20} strokeWidth={1.8} className="text-primary" />
             {PRIVATE_OFFER_LABEL}
           </h2>
           {coupon.status === "draft" || !coupon.private_key ? (
@@ -97,7 +97,7 @@ async function EditCouponContent({
         </section>
       )}
       {coupon.admin_hold && (
-        <div role="note" className="mb-8 rounded-sm border border-urgent bg-white p-4">
+        <div role="note" className="mb-8 rounded-md border border-urgent bg-white p-4">
           <p className="font-semibold text-urgent">{REMOVED_LABEL}</p>
           <p className="mt-1">{coupon.hold_reason ? `Reason: ${coupon.hold_reason}` : "No reason was given."}</p>
           <p className="mt-2 text-sm">

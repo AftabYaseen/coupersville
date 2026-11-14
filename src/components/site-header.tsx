@@ -9,7 +9,7 @@ import { JOIN_HREF } from "@/lib/site-copy";
 function NavLink({ href, label, Icon }: { href: string; label: string; Icon: LucideIcon }) {
   return (
     <Link href={href} className="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-full px-2.5 font-medium text-primary hover:bg-mint-100">
-      <Icon aria-hidden size={20} strokeWidth={1.5} />
+      <Icon aria-hidden size={20} strokeWidth={1.8} />
       <span className="sr-only md:not-sr-only">{label}</span>
     </Link>
   );
@@ -51,7 +51,7 @@ export function SiteHeader() {
             <Link
               key={l.href}
               href={l.href}
-              className="inline-flex min-h-11 items-center rounded-sm px-2.5 text-sm font-medium text-evergreen-900 hover:bg-mint-100 hover:text-primary"
+              className="inline-flex min-h-11 items-center rounded-full px-3 text-sm font-medium text-evergreen-900 hover:bg-mint-100 hover:text-primary"
             >
               {l.label}
             </Link>

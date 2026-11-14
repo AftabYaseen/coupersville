@@ -23,7 +23,7 @@ export function RemoveSavedButton({ couponId, title }: { couponId: string; title
           })
         }
       >
-        <Trash2 aria-hidden size={18} strokeWidth={1.5} />
+        <Trash2 aria-hidden size={18} strokeWidth={1.8} />
         {pending ? "Removing" : "Remove"}
       </button>
       {error && (

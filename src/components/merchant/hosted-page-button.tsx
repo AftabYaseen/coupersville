@@ -76,7 +76,7 @@ export function HostedPageButton({
         </fieldset>
       )}
       {terms && (
-        <div className="grid gap-3 rounded-sm border border-line bg-white p-4">
+        <div className="grid gap-3 rounded-md border border-line bg-white p-4">
           <h3 className="font-semibold">Automatic renewal</h3>
           {Object.entries(terms).map(([value, text]) => (
             <p key={value} data-renewal-terms={value} hidden={value !== (cycle ?? "annual")} className="text-sm tabular">

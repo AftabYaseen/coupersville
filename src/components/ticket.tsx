@@ -77,7 +77,7 @@ export function Ticket({
           )}
           {limits && (
             <li className="flex items-start gap-2">
-              <ReceiptText aria-hidden size={16} strokeWidth={1.5} className="mt-0.5 shrink-0 text-primary" />
+              <ReceiptText aria-hidden size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-primary" />
               <span>
                 <span className="sr-only">Limits: </span>
                 {limits}
@@ -86,7 +86,7 @@ export function Ticket({
           )}
           {store && (
             <li className="flex items-start gap-2">
-              <MapPin aria-hidden size={16} strokeWidth={1.5} className="mt-0.5 shrink-0 text-primary" />
+              <MapPin aria-hidden size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-primary" />
               <span>
                 <span className="sr-only">Store: </span>
                 {store}

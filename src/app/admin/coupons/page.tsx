@@ -155,7 +155,7 @@ async function CouponsContent({ searchParams }: { searchParams: PageProps<"/admi
             Clear filters
           </Link>
           <button type="submit" className="btn">
-            <Search aria-hidden size={18} strokeWidth={1.5} />
+            <Search aria-hidden size={18} strokeWidth={1.8} />
             Show coupons
           </button>
         </div>
@@ -189,19 +189,19 @@ async function CouponsContent({ searchParams }: { searchParams: PageProps<"/admi
               <li key={c.id} className="panel grid gap-3 p-4 md:grid-cols-[1fr_auto] md:items-start">
                 <div className="min-w-0">
                   <p className="flex flex-wrap items-center gap-2">
-                    <span className="offer-text bg-accent px-1.5 pt-1 pb-0.5 text-xl tabular">
+                    <span className="offer-text text-xl text-evergreen-900 tabular">
                       {formatOffer(c.discount_type, Number(c.discount_value))}
                     </span>
                     <span className="font-semibold">{c.title}</span>
                     {c.visibility === "private" && (
                       <span className="inline-flex items-center gap-1 text-sm font-medium">
-                        <LockKeyhole aria-hidden size={16} strokeWidth={1.5} className="text-primary" />
+                        <LockKeyhole aria-hidden size={16} strokeWidth={1.8} className="text-primary" />
                         {PRIVATE_OFFER_LABEL}
                       </span>
                     )}
                     {c.featured && (
                       <span className="inline-flex items-center gap-1 text-sm font-medium">
-                        <Star aria-hidden size={16} strokeWidth={1.5} className="text-primary" />
+                        <Star aria-hidden size={16} strokeWidth={1.8} className="text-primary" />
                         Featured
                       </span>
                     )}

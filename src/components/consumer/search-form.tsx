@@ -119,7 +119,7 @@ export function SearchForm({
         {usingLocation && <input type="hidden" name="near" value="1" />}
 
         <button type="submit" className="btn w-full sm:w-auto sm:justify-self-start">
-          <Search aria-hidden size={18} strokeWidth={1.5} />
+          <Search aria-hidden size={18} strokeWidth={1.8} />
           Search deals
         </button>
       </Form>

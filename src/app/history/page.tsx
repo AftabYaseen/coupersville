@@ -76,7 +76,7 @@ async function HistoryContent() {
                   <span className="font-semibold tabular">{formatOffer(r.discount_type, Number(r.discount_value))}</span>, {r.title}
                 </span>
                 <span className="flex items-start gap-1.5 text-sm">
-                  <MapPin aria-hidden size={16} strokeWidth={1.5} className="mt-0.5 shrink-0 text-primary" />
+                  <MapPin aria-hidden size={16} strokeWidth={1.8} className="mt-0.5 shrink-0 text-primary" />
                   {store}
                 </span>
               </span>

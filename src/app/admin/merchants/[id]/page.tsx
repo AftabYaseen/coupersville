@@ -115,7 +115,7 @@ async function BusinessContent({
   return (
     <div className="mx-auto grid max-w-4xl gap-6 px-4 py-10">
       <Link href="/admin/merchants" className="inline-flex min-h-11 items-center gap-2 justify-self-start font-medium text-primary">
-        <ArrowLeft aria-hidden size={18} strokeWidth={1.5} />
+        <ArrowLeft aria-hidden size={18} strokeWidth={1.8} />
         All merchants
       </Link>
 
@@ -146,7 +146,7 @@ async function BusinessContent({
       </div>
 
       {business.status === "suspended" && (
-        <p className="rounded-sm border border-urgent bg-white p-4 text-urgent">
+        <p className="rounded-md border border-urgent bg-white p-4 text-urgent">
           Suspended. None of this business&apos;s coupons are shown to shoppers, and staff cannot redeem them.
         </p>
       )}

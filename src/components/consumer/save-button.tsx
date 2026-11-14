@@ -56,9 +56,9 @@ export function SaveButton({ couponId, saved, signedIn, saveOnArrival }: Props) 
     <div className="grid gap-2">
       <button type="button" className="btn btn-secondary w-full" aria-pressed={signedIn ? saved : undefined} disabled={pending} onClick={toggle}>
         {saved ? (
-          <BookmarkCheck aria-hidden size={18} strokeWidth={1.5} />
+          <BookmarkCheck aria-hidden size={18} strokeWidth={1.8} />
         ) : (
-          <Bookmark aria-hidden size={18} strokeWidth={1.5} />
+          <Bookmark aria-hidden size={18} strokeWidth={1.8} />
         )}
         {saved ? "Saved" : "Save for later"}
       </button>

@@ -24,7 +24,7 @@ export default function CategoryPage({ params }: PageProps<"/c/[category]">) {
       <Suspense
         fallback={
           <div className="grid gap-8">
-            <div className="h-28 rounded-sm border border-line bg-white" aria-hidden />
+            <div className="h-28 rounded-md border border-line bg-white" aria-hidden />
             <TicketGridSkeleton count={3} />
           </div>
         }
@@ -44,7 +44,7 @@ async function CategoryContent({ params }: { params: PageProps<"/c/[category]">[
 
   return (
     <div className="grid gap-8">
-      <header className="overflow-hidden rounded-sm border border-line bg-white">
+      <header className="overflow-hidden rounded-lg border border-line bg-white shadow-sm">
         <span aria-hidden className="flex h-4 border-b border-line">
           {Array.from({ length: 12 }, (_, i) => (
             <span key={i} className={`flex-1 ${i % 2 === 0 ? "bg-primary" : TINT_BG[shop.stock_tint]}`} />

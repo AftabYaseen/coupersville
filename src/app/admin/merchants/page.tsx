@@ -67,7 +67,7 @@ async function MerchantsContent({ searchParams }: { searchParams: PageProps<"/ad
           className="field-input flex-1"
         />
         <button type="submit" className="btn">
-          <Search aria-hidden size={18} strokeWidth={1.5} />
+          <Search aria-hidden size={18} strokeWidth={1.8} />
           Search
         </button>
       </form>
@@ -81,7 +81,7 @@ async function MerchantsContent({ searchParams }: { searchParams: PageProps<"/ad
                 <Link
                   href={href(s.value)}
                   aria-current={current ? "page" : undefined}
-                  className={`inline-flex min-h-11 items-center rounded-sm border border-line px-3 font-medium whitespace-nowrap ${
+                  className={`inline-flex min-h-11 items-center rounded-full border border-line px-4 font-medium whitespace-nowrap ${
                     current ? "bg-primary text-white" : "bg-white text-primary"
                   }`}
                 >

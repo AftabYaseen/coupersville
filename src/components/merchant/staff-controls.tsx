@@ -48,7 +48,7 @@ export function InviteStaffForm() {
         />
       </Field>
       <button type="submit" className="btn justify-self-start" disabled={pending}>
-        <UserPlus aria-hidden size={18} strokeWidth={1.5} />
+        <UserPlus aria-hidden size={18} strokeWidth={1.8} />
         {pending ? "Sending invite" : "Send invite"}
       </button>
       {message && <FormMessage tone={message.tone}>{message.text}</FormMessage>}
@@ -71,7 +71,7 @@ export function CopyLinkButton({ url }: { url: string }) {
   return (
     <div className="grid gap-1">
       <button type="button" className="btn btn-secondary" onClick={copy}>
-        <Copy aria-hidden size={18} strokeWidth={1.5} />
+        <Copy aria-hidden size={18} strokeWidth={1.8} />
         {copied === "copied" ? "Link copied" : "Copy invite link"}
       </button>
       {copied === "failed" && (

@@ -37,7 +37,7 @@ async function LocationsContent() {
         </div>
         {!full && (
           <Link href="/merchant/locations/new" className="btn">
-            <Plus aria-hidden size={18} strokeWidth={1.5} />
+            <Plus aria-hidden size={18} strokeWidth={1.8} />
             Add store
           </Link>
         )}
@@ -63,7 +63,7 @@ async function LocationsContent() {
                     {[loc.city, loc.state, loc.postal_code, loc.country].filter(Boolean).join(", ")}
                   </p>
                   <p className="mt-2 flex items-center gap-1.5 text-sm">
-                    <MapPin aria-hidden size={16} strokeWidth={1.5} className="text-primary" />
+                    <MapPin aria-hidden size={16} strokeWidth={1.8} className="text-primary" />
                     {loc.lat !== null ? "Map pin set" : "No map pin yet"}
                   </p>
                 </div>

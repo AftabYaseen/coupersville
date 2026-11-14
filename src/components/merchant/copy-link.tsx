@@ -30,7 +30,7 @@ export function CopyLink({ url }: { url: string }) {
           onFocus={(e) => e.currentTarget.select()}
         />
         <button type="button" className="btn" onClick={() => void copy()}>
-          <Copy aria-hidden size={18} strokeWidth={1.5} />
+          <Copy aria-hidden size={18} strokeWidth={1.8} />
           Copy link
         </button>
       </div>

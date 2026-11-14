@@ -82,7 +82,7 @@ export function SignInSheet({ open, title, returnPath, onClose, onSignedIn }: Pr
         role="dialog"
         aria-modal="true"
         aria-labelledby={headingId}
-        className="w-full max-w-md rounded-t-sm border border-line bg-white p-5 pb-8 sm:rounded-sm"
+        className="w-full max-w-md rounded-t-lg border border-line bg-white p-5 pb-8 shadow-lg sm:rounded-lg"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-start justify-between gap-3">
@@ -90,7 +90,7 @@ export function SignInSheet({ open, title, returnPath, onClose, onSignedIn }: Pr
             {title}
           </h2>
           <button type="button" className="-m-2 inline-flex size-11 items-center justify-center text-primary" onClick={onClose}>
-            <X aria-hidden size={22} strokeWidth={1.5} />
+            <X aria-hidden size={22} strokeWidth={1.8} />
             <span className="sr-only">Close</span>
           </button>
         </div>
@@ -128,7 +128,7 @@ export function SignInSheet({ open, title, returnPath, onClose, onSignedIn }: Pr
               )}
             </div>
             <button type="submit" className="btn w-full" disabled={pending || !email}>
-              <Mail aria-hidden size={18} strokeWidth={1.5} />
+              <Mail aria-hidden size={18} strokeWidth={1.8} />
               {pending ? "Sending code" : "Email me a code"}
             </button>
           </form>

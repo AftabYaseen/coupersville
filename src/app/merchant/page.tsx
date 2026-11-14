@@ -126,11 +126,11 @@ async function MerchantHome() {
         </div>
         <div className="flex flex-wrap gap-3">
           <Link href="/merchant/coupons/new" className="btn">
-            <Plus aria-hidden size={18} strokeWidth={1.5} />
+            <Plus aria-hidden size={18} strokeWidth={1.8} />
             Create a coupon
           </Link>
           <Link href="/merchant/scan" className="btn btn-secondary">
-            <ScanLine aria-hidden size={18} strokeWidth={1.5} />
+            <ScanLine aria-hidden size={18} strokeWidth={1.8} />
             Scan a coupon
           </Link>
         </div>
@@ -146,8 +146,8 @@ async function MerchantHome() {
       ) : (
         <dl className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
           {summary.map((s) => (
-            <div key={s.label} className="panel p-4">
-              <dt className="font-medium">{s.href ? <Link href={s.href} className="text-primary underline-offset-4 hover:underline">{s.label}</Link> : s.label}</dt>
+            <div key={s.label} className="panel relative p-4">
+              <dt className="font-medium">{s.href ? <Link href={s.href} className="text-primary underline-offset-4 after:absolute after:inset-0 after:rounded-lg hover:underline">{s.label}</Link> : s.label}</dt>
               <dd className="text-3xl font-semibold tabular">{s.value}</dd>
             </div>
           ))}
@@ -155,7 +155,7 @@ async function MerchantHome() {
       )}
 
       {business.status === "suspended" && (
-        <p className="mt-6 rounded-sm border border-urgent bg-white p-4 text-urgent">
+        <p className="mt-6 rounded-md border border-urgent bg-white p-4 text-urgent">
           Your business is suspended, so shoppers cannot see your coupons. Contact Coupersville support to sort it out.
         </p>
       )}

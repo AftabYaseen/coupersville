@@ -74,11 +74,11 @@ async function CategoriesContent() {
                     </div>
                     <div className="flex flex-wrap items-start gap-2">
                       <ActionButton action={moveCategory.bind(null, c.id, "up")} showSuccess={false}>
-                        <ArrowUp aria-hidden size={18} strokeWidth={1.5} />
+                        <ArrowUp aria-hidden size={18} strokeWidth={1.8} />
                         <span className="sr-only">Move {c.name} up</span>
                       </ActionButton>
                       <ActionButton action={moveCategory.bind(null, c.id, "down")} showSuccess={false}>
-                        <ArrowDown aria-hidden size={18} strokeWidth={1.5} />
+                        <ArrowDown aria-hidden size={18} strokeWidth={1.8} />
                         <span className="sr-only">Move {c.name} down</span>
                       </ActionButton>
                       <ActionButton action={setCategoryActive.bind(null, c.id, !c.active)} showSuccess={false}>

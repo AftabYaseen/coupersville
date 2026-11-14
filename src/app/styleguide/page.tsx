@@ -4,16 +4,16 @@ import { Ticket, formatOffer } from "@/components/ticket";
 export const metadata: Metadata = { title: "Ticket style" };
 
 const SWATCHES = [
-  ["ink", "bg-primary"],
-  ["ink-deep", "bg-evergreen-900"],
-  ["marigold", "bg-accent"],
-  ["paper", "bg-cream-50"],
+  ["evergreen-700 (primary)", "bg-primary"],
+  ["evergreen-900 (ink)", "bg-evergreen-900"],
+  ["marigold-400 (accent)", "bg-accent"],
+  ["cream-50 (page)", "bg-cream-50"],
   ["white", "bg-white"],
-  ["signal", "bg-urgent"],
-  ["stock-mint", "bg-mint-100"],
-  ["stock-pink", "bg-brick-100"],
-  ["stock-sky", "bg-sky-100"],
-  ["stock-butter", "bg-marigold-100"],
+  ["brick-600 (urgent)", "bg-urgent"],
+  ["mint-100 (tint mint)", "bg-mint-100"],
+  ["brick-100 (tint pink)", "bg-brick-100"],
+  ["sky-100 (tint sky)", "bg-sky-100"],
+  ["marigold-100 (tint butter)", "bg-marigold-100"],
 ] as const;
 
 export default function StyleguidePage() {
@@ -81,6 +81,9 @@ export default function StyleguidePage() {
         </button>
         <button type="button" className="btn btn-secondary">
           Save draft
+        </button>
+        <button type="button" className="btn btn-accent">
+          Find my deals
         </button>
         <button type="button" className="btn" disabled>
           Redeem now

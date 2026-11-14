@@ -43,8 +43,8 @@ export function PioneerSeatsNote({ offer }: { offer: PioneerOffer }) {
   const note = seatsNote(offer);
   if (!note) return null;
   return (
-    <aside aria-label={`${offer.name} places`} className="flex gap-3 rounded-sm border border-line bg-sky-100 p-4">
-      <Info aria-hidden size={20} strokeWidth={1.5} className="mt-0.5 shrink-0 text-primary" />
+    <aside aria-label={`${offer.name} places`} className="flex gap-3 rounded-md border border-line bg-sky-100 p-4">
+      <Info aria-hidden size={20} strokeWidth={1.8} className="mt-0.5 shrink-0 text-primary" />
       <p>
         {note}{" "}
         <Link href="/business-membership" className="font-medium text-primary underline underline-offset-4">
@@ -83,7 +83,7 @@ export function PioneerCircleContent({ offer, seatsNote: withNote = false }: { o
           There is <strong>nothing to sign</strong>. We simply want every business joining the {name} to understand what being an
           active Pioneer looks like.
         </p>
-        <p className="rounded-sm border border-line bg-marigold-100 p-4 font-semibold">
+        <p className="rounded-md border border-line bg-marigold-100 p-4 font-semibold">
           We don&apos;t expect perfection. We ask for participation, honest feedback, and communication.
         </p>
       </Section>
@@ -214,7 +214,7 @@ export function PioneerCircleContent({ offer, seatsNote: withNote = false }: { o
         </p>
         <p>We&apos;ll start with a conversation and see what makes sense.</p>
         <p>If stepping back is the best choice, the business can transition to a special place in our Pioneer community as a:</p>
-        <div className="grid gap-3 rounded-sm border border-line bg-sky-100 p-5">
+        <div className="grid gap-3 rounded-md border border-line bg-sky-100 p-5">
           <h3 className="text-2xl font-semibold text-primary">Coupersville Honorary Pioneer</h3>
           <p className="font-semibold">Always part of our beginning</p>
           <p>
@@ -253,7 +253,7 @@ export function PioneerCircleContent({ offer, seatsNote: withNote = false }: { o
 
       <Section id="pioneer-year" title="Completing your Pioneer year">
         <p>Pioneers who remain actively engaged through their introductory 12 months become part of the:</p>
-        <div className="grid gap-1 rounded-sm border border-line bg-marigold-100 p-5">
+        <div className="grid gap-1 rounded-md border border-line bg-marigold-100 p-5">
           <p className="text-2xl font-semibold text-primary">Original Coupersville {name}</p>
           <p className="font-semibold">One of the original {offer.seats ?? "Pioneers"}</p>
         </div>

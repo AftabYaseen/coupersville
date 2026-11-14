@@ -149,12 +149,12 @@ export function LocationFields({ prefix = "" }: { prefix?: string }) {
         )}
         <div className="mt-3 flex flex-wrap gap-2">
           <button type="button" className="btn btn-secondary" onClick={pinToCurrentPosition} disabled={locating}>
-            <LocateFixed aria-hidden size={18} strokeWidth={1.5} />
+            <LocateFixed aria-hidden size={18} strokeWidth={1.8} />
             {locating ? "Finding location" : pinned ? "Update pin to my location" : "Use my current location"}
           </button>
           {pinned && (
             <button type="button" className="btn btn-secondary" onClick={clearPin}>
-              <X aria-hidden size={18} strokeWidth={1.5} />
+              <X aria-hidden size={18} strokeWidth={1.8} />
               Remove pin
             </button>
           )}

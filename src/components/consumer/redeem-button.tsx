@@ -31,7 +31,7 @@ export function RedeemButton({ couponId, signedIn, label = "Redeem now", variant
     return (
       <div className="grid gap-2">
         <button type="button" className={className} disabled aria-describedby={`when-${couponId}`}>
-          <CalendarClock aria-hidden size={18} strokeWidth={1.5} />
+          <CalendarClock aria-hidden size={18} strokeWidth={1.8} />
           {label}
         </button>
         <p id={`when-${couponId}`} className="text-center text-sm font-medium">
@@ -44,7 +44,7 @@ export function RedeemButton({ couponId, signedIn, label = "Redeem now", variant
   return (
     <div className="grid gap-2">
       <button type="button" className={className} onClick={() => (signedIn ? setStepOpen(true) : setSheetOpen(true))}>
-        <QrCode aria-hidden size={18} strokeWidth={1.5} />
+        <QrCode aria-hidden size={18} strokeWidth={1.8} />
         {label}
       </button>
       <SignInSheet
@@ -96,7 +96,7 @@ function GenerateStep({ couponId, privateKey, onClose }: { couponId: string; pri
         aria-modal="true"
         aria-labelledby={headingId}
         aria-describedby={textId}
-        className="grid w-full max-w-md gap-4 rounded-t-sm border border-line bg-white p-5 pb-8 sm:rounded-sm"
+        className="grid w-full max-w-md gap-4 rounded-t-lg border border-line bg-white p-5 pb-8 shadow-lg sm:rounded-lg"
         onClick={(e) => e.stopPropagation()}
       >
         <h2 id={headingId} className="text-xl font-semibold">
@@ -109,7 +109,7 @@ function GenerateStep({ couponId, privateKey, onClose }: { couponId: string; pri
         {error && <FormMessage tone="error">{error}</FormMessage>}
         <div className="grid gap-3 sm:grid-cols-2">
           <button ref={generateRef} type="button" className="btn" disabled={pending} onClick={generate}>
-            <QrCode aria-hidden size={18} strokeWidth={1.5} />
+            <QrCode aria-hidden size={18} strokeWidth={1.8} />
             {pending ? "Getting your code" : "Generate my QR coupon"}
           </button>
           <button type="button" className="btn btn-secondary" disabled={pending} onClick={onClose}>

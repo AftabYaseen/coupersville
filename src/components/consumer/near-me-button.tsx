@@ -43,7 +43,7 @@ export function NearMeButton({ placeInputId, keepParams = false }: { placeInputI
   return (
     <div>
       <button type="button" className="btn btn-secondary" onClick={locate} disabled={state === "locating"}>
-        <LocateFixed aria-hidden size={18} strokeWidth={1.5} />
+        <LocateFixed aria-hidden size={18} strokeWidth={1.8} />
         {state === "locating" ? "Finding you" : "Use my location"}
       </button>
       <p role="status" className="mt-2 text-sm">
