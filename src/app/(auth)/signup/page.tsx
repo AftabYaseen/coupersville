@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Suspense } from "react";
 import { listActiveCategories } from "@/lib/merchant";
 import { SignupForm } from "@/components/auth/signup-form";
@@ -31,6 +32,7 @@ async function SignupContent({ searchParams }: { searchParams: PageProps<"/signu
           business account.
         </p>
         <MerchantSignupForm categories={categories.map((c) => ({ id: c.id, name: c.name }))} />
+        <SignupHelpLink />
       </>
     );
   }
@@ -40,6 +42,17 @@ async function SignupContent({ searchParams }: { searchParams: PageProps<"/signu
       <h1 className="wordmark text-3xl text-primary">Create an account</h1>
       <p className="mt-2 mb-6">Browse freely. An account lets you save and redeem coupons.</p>
       <SignupForm next={next} />
+      <SignupHelpLink />
     </>
+  );
+}
+
+function SignupHelpLink() {
+  return (
+    <p className="mt-4 text-center text-sm">
+      <Link href="/contact" className="inline-block py-3 font-medium text-primary underline underline-offset-4">
+        Having Trouble Creating An Account?
+      </Link>
+    </p>
   );
 }

@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { Bookmark, CircleUser, History, LayoutDashboard, ScanLine, Search, Store, type LucideIcon } from "lucide-react";
 import { getMemberships, getSessionUser } from "@/lib/auth";
 import { signOut } from "@/app/(auth)/actions";
+import { ReportIssueLink } from "@/components/report-issue-link";
 import { JOIN_HREF } from "@/lib/site-copy";
 
 function NavLink({ href, label, Icon }: { href: string; label: string; Icon: LucideIcon }) {
@@ -22,6 +23,9 @@ const SITE_LINKS = [
   { href: "/for-businesses", label: "For businesses" },
   { href: "/business-membership", label: "Business membership" },
 ];
+
+const reportLinkClass =
+  "min-h-11 items-center rounded-full px-3 text-sm font-medium text-evergreen-900 hover:bg-mint-100 hover:text-primary";
 
 export function SiteHeader() {
   return (
@@ -59,6 +63,9 @@ export function SiteHeader() {
           <Suspense fallback={null}>
             <MerchantSignIn />
           </Suspense>
+          <Suspense fallback={null}>
+            <MobileReportLink />
+          </Suspense>
         </nav>
       </div>
     </header>
@@ -73,6 +80,12 @@ async function MerchantSignIn() {
       Merchant sign in
     </Link>
   );
+}
+
+// The account row is icon-only below md, so the words live in this wrapping row on a phone.
+async function MobileReportLink() {
+  if (!(await getSessionUser())) return null;
+  return <ReportIssueLink className={`inline-flex md:hidden ${reportLinkClass}`} />;
 }
 
 async function UserNav() {
@@ -109,6 +122,7 @@ async function UserNav() {
       <NavLink href="/saved" label="Saved" Icon={Bookmark} />
       {!portal && <NavLink href="/history" label="History" Icon={History} />}
       <NavLink href="/account" label="Account" Icon={CircleUser} />
+      <ReportIssueLink className={`hidden md:inline-flex ${reportLinkClass}`} />
       <form action={signOut} className="hidden sm:block">
         <button type="submit" className="btn btn-secondary ml-1 px-3">
           Sign out

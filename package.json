@@ -7,6 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test:report-token": "node --experimental-strip-types --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/report-token.test.mts",
     "staging:build": "node scripts/staging.mjs build",
     "staging:start": "node scripts/staging.mjs start"
   },
