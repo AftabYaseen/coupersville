@@ -22,20 +22,19 @@ const ROW_SIZE = 6;
 export default function Home() {
   return (
     <div>
-      {/* Hero: the marketplace line and headline beside the illustrated Main Street, then the search
-          bar across the hero. The town sign photo now lives on the About page. */}
+      {/* Hero: a small marketplace badge, then the headline beside the illustrated Main Street, then
+          the search bar across the hero. The town sign photo now lives on the About page. */}
       <section
         aria-labelledby="welcome-heading"
         className="bg-[radial-gradient(1200px_500px_at_85%_-10%,rgba(242,179,61,0.22),transparent_60%),radial-gradient(900px_500px_at_-10%_110%,rgba(31,77,63,0.10),transparent_60%)]"
       >
         <div className="mx-auto grid max-w-5xl items-center gap-8 px-4 pt-10 pb-12 sm:pt-14 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:gap-12">
           <div>
-            <p className="text-lg font-semibold text-primary">Local offers. Local shoppers. One simple marketplace.</p>
-            <p className="mt-2 max-w-xl text-stone-600">
-              Coupersville is a digital coupon marketplace that connects local businesses with shoppers ready to discover them.
+            {/* Pill on wider screens; on a phone the same line wraps, so it stays a quiet eyebrow. */}
+            <p className="text-sm font-semibold text-primary sm:inline-flex sm:items-center sm:rounded-full sm:bg-mint-100 sm:px-3 sm:py-1.5 sm:text-[0.8125rem] sm:leading-snug">
+              Local offers. Local shoppers. One simple marketplace.
             </p>
-            <p className="mt-6 text-lg font-medium">Come see what&apos;s happening in Coupersville.</p>
-            <h1 id="welcome-heading" className="wordmark mt-1 text-[clamp(2.5rem,1.6rem+3.6vw,4.5rem)] text-evergreen-900">
+            <h1 id="welcome-heading" className="wordmark mt-4 text-[clamp(2.5rem,1.6rem+3.6vw,4.5rem)] text-evergreen-900">
               Where good deals{" "}
               <span className="bg-[linear-gradient(transparent_62%,rgba(242,179,61,0.55)_62%_92%,transparent_92%)] text-primary">
                 live.
@@ -44,6 +43,9 @@ export default function Home() {
             <p className="mt-4 max-w-xl text-lg text-stone-600">
               Discover savings from restaurants, shops, services and businesses near you and beyond. Find an offer you love, get
               your digital coupon and enjoy the savings.
+            </p>
+            <p className="mt-3 max-w-xl text-stone-600">
+              Coupersville is a digital coupon marketplace that connects local businesses with shoppers ready to discover them.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link href="/search" className="btn">
